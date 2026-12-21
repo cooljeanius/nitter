@@ -1,8 +1,8 @@
 # Nitter
 
-[![Test Matrix](https://github.com/zedeus/nitter/workflows/Tests/badge.svg)](https://github.com/zedeus/nitter/actions/workflows/run-tests.yml)
-[![Test Matrix](https://github.com/zedeus/nitter/workflows/Docker/badge.svg)](https://github.com/zedeus/nitter/actions/workflows/build-docker.yml)
-[![License](https://img.shields.io/github/license/zedeus/nitter?style=flat)](#license)
+[![Test Matrix](https://github.com/cooljeanius/nitter/workflows/Tests/badge.svg)](https://github.com/cooljeanius/nitter/actions/workflows/run-tests.yml)
+[![Test Matrix](https://github.com/cooljeanius/nitter/workflows/Docker/badge.svg)](https://github.com/cooljeanius/nitter/actions/workflows/build-docker.yml)
+[![License](https://img.shields.io/github/license/cooljeanius/nitter?style=flat)](#license)
 
 > [!NOTE]
 > On 24 August 2026 cease and desist letters were sent by X Corp. demanding a permanent takedown of Nitter instances and the project's repository.

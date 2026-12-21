@@ -17,7 +17,7 @@ env:
 
 permissions:
   contents: read
-  packages: read
+  actions: write
 
 jobs:
   tests:

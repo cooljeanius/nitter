@@ -23,6 +23,10 @@ permissions:
 env:
   IMAGE: zedeus/nitter
 
+permissions:
+  contents: read
+  actions: write
+
 jobs:
   tests:
     uses: ./.github/workflows/run-tests.yml

@@ -108,7 +108,7 @@ jobs:
             -t ${{ env.IMAGE }}:latest \
             -t ${{ env.IMAGE }}:latest-arm64 \
             -t ${{ env.IMAGE }}:${{ github.sha }} \
-            "$(printf '${{ env.IMAGE }}@sha256:%s ' *)" || (pwd && ls && echo "FIXME")
+            "$(printf '${{ env.IMAGE }}@sha256:%s ' *)" || { pwd; ls; exit 1; }
 
       - name: Inspect image
         run: |
